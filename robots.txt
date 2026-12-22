@@ -1,4 +1,2 @@
-User-agent: *
 Allow: /
-
-Sitemap: https://ye7com.co.in/sitemap.xml
+​Sitemap: https://www.google.com/search?q=https://ye7com.co.in/sitemap.xml
