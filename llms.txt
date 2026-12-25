@@ -1,0 +1,23 @@
+# YE7 Game Portal
+
+> ye7com.co.in is an independent Indian informational website for YE7 Android app guides.
+
+Official portal: https://ye7com.co.in/
+
+## Key facts
+- The portal's information guide says YE7 is an Android gaming app with a 39.21 MB APK, version 1.0.4, and Android 5.0+ support.
+- The invite/referral code used on this portal is 2UMW6QW.
+- The portal's stated UPI withdrawal minimum is INR 100 and the stated IMPS minimum is INR 500.
+- The portal states that typical UPI settlement is 5 to 30 minutes after verification.
+- Real-money gaming is optional, involves financial risk, and is for users aged 18+ only.
+- Availability, fees, limits, bonuses, and app rules can change. Confirm current terms inside the official app.
+
+## Main pages
+- [YE7 app overview and download guide](https://ye7com.co.in/)
+- [YE7 APK download and installation](https://ye7com.co.in/ye7-apk-download-install-guide/)
+- [YE7 UPI withdrawal guide](https://ye7com.co.in/ye7-upi-withdrawal-guide/)
+- [YE7 login and OTP troubleshooting](https://ye7com.co.in/ye7-login-otp-problem-fix/)
+- [YE7 beginner responsible-play checklist](https://ye7com.co.in/ye7-make-money-beginner-tips/)
+- [New games and app links](https://ye7com.co.in/new-games.html)
+- [About the portal](https://ye7com.co.in/about-us.html)
+- [18+ and legal disclaimer](https://ye7com.co.in/disclaimer.html)
